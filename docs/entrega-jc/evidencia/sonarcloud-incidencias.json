@@ -1,0 +1,478 @@
+{
+    "total": 7,
+    "p": 1,
+    "ps": 500,
+    "paging": {
+        "pageIndex": 1,
+        "pageSize": 500,
+        "total": 7
+    },
+    "effortTotal": 50,
+    "debtTotal": 50,
+    "issues": [
+        {
+            "key": "AaJeC3McKTaVoK4s2dVA",
+            "rule": "javascript:S8786",
+            "severity": "MAJOR",
+            "component": "JoseOrtega8_MedSchedule-:resources/js/admin-rbac.js",
+            "project": "JoseOrtega8_MedSchedule-",
+            "line": 30,
+            "hash": "cb3bf0ce5ffc616580c92673f63690bf",
+            "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 17,
+                "endOffset": 27
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+            "effort": "20min",
+            "debt": "20min",
+            "author": "",
+            "tags": [
+                "performance",
+                "regex"
+            ],
+            "creationDate": "2026-12-10T03:41:24+0000",
+            "updateDate": "2026-12-10T03:41:24+0000",
+            "type": "CODE_SMELL",
+            "organization": "joseortega8",
+            "branch": "feat/josecarlos-sdd-terraform",
+            "cleanCodeAttribute": "EFFICIENT",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "JoseOrtega8_MedSchedule-",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "077ca4d6-37ca-48bf-9711-6c120782d969",
+            "lastChangeSource": "ANALYSIS",
+            "producer": "SCANNER"
+        },
+        {
+            "key": "AaJeC3MlKTaVoK4s2dVC",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "JoseOrtega8_MedSchedule-:resources/js/agenda.js",
+            "project": "JoseOrtega8_MedSchedule-",
+            "line": 358,
+            "hash": "c1c764d6fbed715efc356251aff28a07",
+            "textRange": {
+                "startLine": 358,
+                "endLine": 358,
+                "startOffset": 8,
+                "endOffset": 49
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "",
+            "tags": [
+                "async",
+                "es2017",
+                "promise",
+                "type-dependent"
+            ],
+            "creationDate": "2026-12-10T03:41:24+0000",
+            "updateDate": "2026-12-10T03:41:24+0000",
+            "type": "BUG",
+            "organization": "joseortega8",
+            "branch": "feat/josecarlos-sdd-terraform",
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "JoseOrtega8_MedSchedule-",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "077ca4d6-37ca-48bf-9711-6c120782d969",
+            "lastChangeSource": "ANALYSIS",
+            "producer": "SCANNER"
+        },
+        {
+            "key": "AaJeC3MlKTaVoK4s2dVD",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "JoseOrtega8_MedSchedule-:resources/js/agenda.js",
+            "project": "JoseOrtega8_MedSchedule-",
+            "line": 363,
+            "hash": "79d5528699c9d61af660880a13d2e7af",
+            "textRange": {
+                "startLine": 363,
+                "endLine": 363,
+                "startOffset": 8,
+                "endOffset": 49
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "",
+            "tags": [
+                "async",
+                "es2017",
+                "promise",
+                "type-dependent"
+            ],
+            "creationDate": "2026-12-10T03:41:24+0000",
+            "updateDate": "2026-12-10T03:41:24+0000",
+            "type": "BUG",
+            "organization": "joseortega8",
+            "branch": "feat/josecarlos-sdd-terraform",
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "JoseOrtega8_MedSchedule-",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "077ca4d6-37ca-48bf-9711-6c120782d969",
+            "lastChangeSource": "ANALYSIS",
+            "producer": "SCANNER"
+        },
+        {
+            "key": "AaJeC3MhKTaVoK4s2dVB",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "JoseOrtega8_MedSchedule-:resources/js/especialidades.js",
+            "project": "JoseOrtega8_MedSchedule-",
+            "line": 383,
+            "hash": "9285034cff6831dfb76416bbf54f7aa4",
+            "textRange": {
+                "startLine": 383,
+                "endLine": 383,
+                "startOffset": 8,
+                "endOffset": 28
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "",
+            "tags": [
+                "async",
+                "es2017",
+                "promise",
+                "type-dependent"
+            ],
+            "creationDate": "2026-12-10T03:41:24+0000",
+            "updateDate": "2026-12-10T03:41:24+0000",
+            "type": "BUG",
+            "organization": "joseortega8",
+            "branch": "feat/josecarlos-sdd-terraform",
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "JoseOrtega8_MedSchedule-",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "077ca4d6-37ca-48bf-9711-6c120782d969",
+            "lastChangeSource": "ANALYSIS",
+            "producer": "SCANNER"
+        },
+        {
+            "key": "AaJeC3MLKTaVoK4s2dU9",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "JoseOrtega8_MedSchedule-:resources/js/patient-dashboard.js",
+            "project": "JoseOrtega8_MedSchedule-",
+            "line": 7,
+            "hash": "500141f90188b3c6185a4b1de05bd6b0",
+            "textRange": {
+                "startLine": 7,
+                "endLine": 7,
+                "startOffset": 4,
+                "endOffset": 24
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "",
+            "tags": [
+                "async",
+                "es2017",
+                "promise",
+                "type-dependent"
+            ],
+            "creationDate": "2026-12-10T03:41:24+0000",
+            "updateDate": "2026-12-10T03:41:24+0000",
+            "type": "BUG",
+            "organization": "joseortega8",
+            "branch": "feat/josecarlos-sdd-terraform",
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "JoseOrtega8_MedSchedule-",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "077ca4d6-37ca-48bf-9711-6c120782d969",
+            "lastChangeSource": "ANALYSIS",
+            "producer": "SCANNER"
+        },
+        {
+            "key": "AaJeC3MLKTaVoK4s2dU-",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "JoseOrtega8_MedSchedule-:resources/js/patient-dashboard.js",
+            "project": "JoseOrtega8_MedSchedule-",
+            "line": 57,
+            "hash": "500141f90188b3c6185a4b1de05bd6b0",
+            "textRange": {
+                "startLine": 57,
+                "endLine": 57,
+                "startOffset": 12,
+                "endOffset": 32
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "",
+            "tags": [
+                "async",
+                "es2017",
+                "promise",
+                "type-dependent"
+            ],
+            "creationDate": "2026-12-10T03:41:24+0000",
+            "updateDate": "2026-12-10T03:41:24+0000",
+            "type": "BUG",
+            "organization": "joseortega8",
+            "branch": "feat/josecarlos-sdd-terraform",
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "JoseOrtega8_MedSchedule-",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "077ca4d6-37ca-48bf-9711-6c120782d969",
+            "lastChangeSource": "ANALYSIS",
+            "producer": "SCANNER"
+        },
+        {
+            "key": "AaJeC3MLKTaVoK4s2dU_",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "JoseOrtega8_MedSchedule-:resources/js/patient-dashboard.js",
+            "project": "JoseOrtega8_MedSchedule-",
+            "line": 136,
+            "hash": "fd285e3d5a5a65645047e25ed05f2769",
+            "textRange": {
+                "startLine": 136,
+                "endLine": 136,
+                "startOffset": 4,
+                "endOffset": 31
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "",
+            "tags": [
+                "async",
+                "es2017",
+                "promise",
+                "type-dependent"
+            ],
+            "creationDate": "2026-12-10T03:41:24+0000",
+            "updateDate": "2026-12-10T03:41:24+0000",
+            "type": "BUG",
+            "organization": "joseortega8",
+            "branch": "feat/josecarlos-sdd-terraform",
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "JoseOrtega8_MedSchedule-",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "077ca4d6-37ca-48bf-9711-6c120782d969",
+            "lastChangeSource": "ANALYSIS",
+            "producer": "SCANNER"
+        }
+    ],
+    "components": [
+        {
+            "organization": "joseortega8",
+            "key": "JoseOrtega8_MedSchedule-:resources/js/patient-dashboard.js",
+            "uuid": "AaJeC2_sKTaVoK4s2dUI",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "patient-dashboard.js",
+            "longName": "resources/js/patient-dashboard.js",
+            "path": "resources/js/patient-dashboard.js",
+            "branch": "feat/josecarlos-sdd-terraform"
+        },
+        {
+            "organization": "joseortega8",
+            "key": "JoseOrtega8_MedSchedule-:resources/js/admin-rbac.js",
+            "uuid": "AaJeC2_sKTaVoK4s2dUJ",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "admin-rbac.js",
+            "longName": "resources/js/admin-rbac.js",
+            "path": "resources/js/admin-rbac.js",
+            "branch": "feat/josecarlos-sdd-terraform"
+        },
+        {
+            "organization": "joseortega8",
+            "key": "JoseOrtega8_MedSchedule-:resources/js/agenda.js",
+            "uuid": "AaJeC2_sKTaVoK4s2dUQ",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "agenda.js",
+            "longName": "resources/js/agenda.js",
+            "path": "resources/js/agenda.js",
+            "branch": "feat/josecarlos-sdd-terraform"
+        },
+        {
+            "organization": "joseortega8",
+            "key": "JoseOrtega8_MedSchedule-",
+            "uuid": "AaJd_SP4UzkbGAtXrz9o",
+            "enabled": true,
+            "qualifier": "TRK",
+            "name": "JoseOrtega8_MedSchedule-",
+            "longName": "JoseOrtega8_MedSchedule-",
+            "branch": "feat/josecarlos-sdd-terraform"
+        },
+        {
+            "organization": "joseortega8",
+            "key": "JoseOrtega8_MedSchedule-:resources/js/especialidades.js",
+            "uuid": "AaJeC2_sKTaVoK4s2dUN",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "especialidades.js",
+            "longName": "resources/js/especialidades.js",
+            "path": "resources/js/especialidades.js",
+            "branch": "feat/josecarlos-sdd-terraform"
+        }
+    ],
+    "organizations": [
+        {
+            "key": "joseortega8",
+            "name": "JoseOrtega8"
+        }
+    ],
+    "facets": [
+        {
+            "property": "severities",
+            "values": [
+                {
+                    "val": "MAJOR",
+                    "count": 7
+                },
+                {
+                    "val": "INFO",
+                    "count": 0
+                },
+                {
+                    "val": "MINOR",
+                    "count": 0
+                },
+                {
+                    "val": "CRITICAL",
+                    "count": 0
+                },
+                {
+                    "val": "BLOCKER",
+                    "count": 0
+                }
+            ]
+        },
+        {
+            "property": "impactSeverities",
+            "values": [
+                {
+                    "val": "HIGH",
+                    "count": 0
+                },
+                {
+                    "val": "MEDIUM",
+                    "count": 7
+                },
+                {
+                    "val": "LOW",
+                    "count": 0
+                },
+                {
+                    "val": "INFO",
+                    "count": 0
+                },
+                {
+                    "val": "BLOCKER",
+                    "count": 0
+                }
+            ]
+        },
+        {
+            "property": "rules",
+            "values": [
+                {
+                    "val": "javascript:S9383",
+                    "count": 6
+                },
+                {
+                    "val": "javascript:S8786",
+                    "count": 1
+                }
+            ]
+        },
+        {
+            "property": "impactSoftwareQualities",
+            "values": [
+                {
+                    "val": "MAINTAINABILITY",
+                    "count": 0
+                },
+                {
+                    "val": "SECURITY",
+                    "count": 0
+                },
+                {
+                    "val": "RELIABILITY",
+                    "count": 7
+                }
+            ]
+        }
+    ]
+}

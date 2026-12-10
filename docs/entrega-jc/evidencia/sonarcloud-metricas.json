@@ -1,0 +1,100 @@
+{
+    "component": {
+        "id": "AaJd_SP4UzkbGAtXrz9o",
+        "key": "JoseOrtega8_MedSchedule-",
+        "name": "JoseOrtega8_MedSchedule-",
+        "qualifier": "TRK",
+        "measures": [
+            {
+                "metric": "coverage",
+                "value": "0.0",
+                "bestValue": false
+            },
+            {
+                "metric": "reliability_rating",
+                "value": "3.0",
+                "bestValue": false
+            },
+            {
+                "metric": "complexity",
+                "value": "1116"
+            },
+            {
+                "metric": "duplicated_lines_density",
+                "value": "2.8",
+                "bestValue": false
+            },
+            {
+                "metric": "functions",
+                "value": "491"
+            },
+            {
+                "metric": "security_rating",
+                "value": "1.0",
+                "bestValue": true
+            },
+            {
+                "metric": "classes",
+                "value": "48"
+            },
+            {
+                "metric": "software_quality_security_issues",
+                "value": "0",
+                "bestValue": true
+            },
+            {
+                "metric": "comment_lines_density",
+                "value": "2.8",
+                "bestValue": false
+            },
+            {
+                "metric": "security_hotspots",
+                "value": "0",
+                "bestValue": true
+            },
+            {
+                "metric": "sqale_index",
+                "value": "20",
+                "bestValue": false
+            },
+            {
+                "metric": "sqale_rating",
+                "value": "1.0",
+                "bestValue": true
+            },
+            {
+                "metric": "alert_status",
+                "value": "ERROR"
+            },
+            {
+                "metric": "software_quality_reliability_issues",
+                "value": "7",
+                "bestValue": false
+            },
+            {
+                "metric": "cognitive_complexity",
+                "value": "529",
+                "bestValue": false
+            },
+            {
+                "metric": "duplicated_blocks",
+                "value": "12",
+                "bestValue": false
+            },
+            {
+                "metric": "ncloc",
+                "value": "5615"
+            },
+            {
+                "metric": "software_quality_maintainability_issues",
+                "value": "0",
+                "bestValue": true
+            },
+            {
+                "metric": "files",
+                "value": "64"
+            }
+        ],
+        "branch": "feat/josecarlos-sdd-terraform"
+    }
+}
